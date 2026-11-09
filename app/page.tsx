@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Feature43 } from "@/components/feature43";
 import { Feature73 } from "@/components/feature73";
 import { Feature1 } from "@/components/feature1";
@@ -16,6 +17,12 @@ import {
 } from "lucide-react";
 import { Cta34 } from "@/components/cta34";
 import { url } from "inspector";
+
+export const metadata: Metadata = {
+  title: "KI-Agenten & Automatisierung für Unternehmen",
+  description:
+    "oCKai entwickelt individuelle KI-Agenten und Automatisierungen für Marketing, Sales und M&A – passend zu Ihren Prozessen und bestehenden Systemen.",
+};
 
 export default function Home() {
   return (

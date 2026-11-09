@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+	title: "Impressum",
+	description:
+		"Impressum und Anbieterkennzeichnung der oCKai-Website.",
+};
+
 export default function Impressum() {
 	return (
 		<main className="px-6 py-20 md:px-10 md:py-28">

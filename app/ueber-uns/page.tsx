@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { About29 } from "@/components/about29";
 import { Cta34 } from "@/components/cta34";
 import { Feature1 } from "@/components/feature1";
@@ -8,6 +9,12 @@ import { Team1 } from "@/components/team1";
 import { HandFist, BrickWall, Trophy, ChartNoAxesCombined, Megaphone } from "lucide-react";
 
 import { Feature72 } from "@/components/feature72";
+
+export const metadata: Metadata = {
+  title: "Über oCKai und unser Team",
+  description:
+    "Lernen Sie das Team von oCKai kennen: Wir verbinden KI-Engineering und Prozessverständnis, um Unternehmen mit individuellen Automatisierungen zu unterstützen.",
+};
 
 export default function AboutUs() {
   return (

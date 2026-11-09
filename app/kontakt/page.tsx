@@ -1,7 +1,14 @@
 
+import type { Metadata } from "next";
 import { BookADemo1 } from "@/components/bookademo1";
 import { Contact7 } from "@/components/contact7";
 import { Feature1 } from "@/components/feature1";
+
+export const metadata: Metadata = {
+    title: "Kontakt und Erstgespräch",
+    description:
+        "Besprechen Sie Ihren Automatisierungs-Anwendungsfall mit oCKai. Fragen Sie ein persönliches Erstgespräch zu KI-Agenten und Geschäftsprozessen an.",
+};
 
 export default function Kontakt() {
     return (

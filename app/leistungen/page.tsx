@@ -1,5 +1,5 @@
 
-
+import type { Metadata } from "next";
 import { Cta38 } from "@/components/cta38";
 import { Faq1 } from "@/components/faq1";
 import { Feature13 } from "@/components/feature13";
@@ -21,6 +21,11 @@ import {
   Blend
 } from "lucide-react";
 
+export const metadata: Metadata = {
+  title: "KI-Automatisierung für Marketing, Sales & M&A",
+  description:
+    "Entdecken Sie individuelle KI-Agenten und Automatisierungen für Marketing-, Sales- und M&A-Prozesse – von Workflows bis zu integrierten Softwaresystemen.",
+};
 
 export default function Leistungen() {
   return (

@@ -15,7 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "oCKai | Intelligente Automatisierung",
+  title: {
+    default: "KI-Agenten & Automatisierung für Unternehmen | oCKai",
+    template: "%s | oCKai",
+  },
   description:
     "Individuelle AI Agents und intelligente Automatisierungen für Marketing, Sales und M&A.",
 };

@@ -1,4 +1,12 @@
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Datenschutzerklärung",
+    description:
+        "Informationen zur Verarbeitung personenbezogener Daten und zum Datenschutz auf der Website von oCKai.",
+};
+
 export default function Datenschutz() {
     return (
         <main className="px-6 py-20 md:px-10 md:py-28">
