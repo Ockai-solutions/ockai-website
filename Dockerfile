@@ -7,7 +7,7 @@ RUN npm ci
 
 COPY . .
 
-ENV NEXT_PUBLIC_VERSION="v0.1.0"
+ENV NEXT_PUBLIC_VERSION="v1.0.0"
 
 RUN npm run build
 

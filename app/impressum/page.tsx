@@ -24,11 +24,11 @@ export default function Impressum() {
 						<strong>Katja Kreyenkamp</strong>
 					</p>
 					<p>
-						Andreas-Bräm-Str. 42
+						Riederstraße. 43,
 						<br />
-						47506 Neukirchen-Vluyn
+						82211 Herrsching
 						<br />
-						Nordrhein-Westfalen, Deutschland
+						Bayern, Deutschland
 					</p>
 					<p>
 						<strong>Vertreten durch:</strong>
@@ -42,7 +42,7 @@ export default function Impressum() {
 				<section className="space-y-5">
 					<h2 className="text-2xl font-semibold tracking-tight text-foreground">Kontakt</h2>
 					<p>
-						E-Mail: <a className="underline underline-offset-4" href="mailto:cakado.business@gmail.com">c.karsten@ockai.de</a>
+						E-Mail: <a className="underline underline-offset-4" href="mailto:info@ockai.de">info@ockai.de</a>
 					</p>
 				</section>
 
