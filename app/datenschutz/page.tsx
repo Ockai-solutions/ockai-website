@@ -19,18 +19,18 @@ export default function Datenschutz() {
 
                 <section className="space-y-5">
                     <h2 className="text-2xl font-semibold tracking-tight text-foreground">1. Verantwortlicher</h2>
-                    <p>Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website ist:</p>
+                    <p>Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website sind:</p>
                     <p>
-                        <strong>Can Karsten</strong>
+                        <strong>Can Karsten & Katja Kreyenkamp</strong>
                         <br />
-                        Andreas-Bräm-Str. 42
+                        Riederstraße. 43
                         <br />
-                        47506 Neukirchen-Vluyn
+                        82211 Herrsching
                         <br />
                         Deutschland
                     </p>
                     <p>
-                        E-Mail: <a className="underline underline-offset-4" href="mailto:cakado.business@gmail.com">c.karsten@ockai.de</a>
+                        E-Mail: <a className="underline underline-offset-4" href="mailto:info@ockai.de">info@ockai.de</a>
                     </p>
                 </section>
 
